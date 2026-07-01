@@ -1,0 +1,166 @@
+canonical_identifier: bkk:krp/KR6q0224/J/v1
+canonical_location: https://kanripo.org/bkk/KR6q0224/J/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 靈瑞尼祖揆符禪師妙湛錄
+  identifiers:
+    krp: KR6q0224
+    cbeta: J35nB338
+    cbeta_old_id: J35nB338
+    authorityid: CA0005969
+    json_key: JB338
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/J/J35/J35nB338.xml
+    old_id: J35nB338
+  edition:
+    short: J
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0224_000-J.yaml, hash: 'sha256:7d2528c3800e135f254cf49924ebc94d5ca77f088da19d1e2a6920da6df8288c'}
+  - {seq: 1, filename: KR6q0224_001-J.yaml, hash: 'sha256:851d86562e8b13fd845fc49e0df14f8179d2d88550420a7de5b6ee312afc1c11'}
+  - {seq: 2, filename: KR6q0224_002-J.yaml, hash: 'sha256:1b2b9742d4d708d33d4d0c5bb19041e6e1d47a26b4ead6de7ddbfaa7d7bc1051'}
+  - {seq: 3, filename: KR6q0224_003-J.yaml, hash: 'sha256:2ec62d56d4ec327efaad6d29f6273bdd329b91ec81430a2b96db3c0a9916edae'}
+  - {seq: 4, filename: KR6q0224_004-J.yaml, hash: 'sha256:829c5c8c5ff3763718881138cba0d41cc29064af81fff6f4a381965066d37fd2'}
+  - {seq: 5, filename: KR6q0224_005-J.yaml, hash: 'sha256:afefdfaac4de3a134cde56c63d2f833d35f7ca93f4702020deac195fe65fa54c'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0224_000-J.markers.yaml, hash: 'sha256:c98b6f0ba704a1731eb9b05ad704c4c54a186490d82b59392f9a5012dd9b0fd7'}
+  - {seq: 1, role: markers, filename: assets/KR6q0224_001-J.markers.yaml, hash: 'sha256:34c9a39c974a8a07573135ffdc55faeb227e6165e8a56e370bb5d33fd83627f9'}
+  - {seq: 2, role: markers, filename: assets/KR6q0224_002-J.markers.yaml, hash: 'sha256:e701acdc5013dd3f760333487abdac86bc5f70f12a1f52f398a66169f9c18fde'}
+  - {seq: 3, role: markers, filename: assets/KR6q0224_003-J.markers.yaml, hash: 'sha256:53d904f7799a08c265f1774d6b7f2dfaef99c7f7c8c39d0f9f10f744e7589a1d'}
+  - {seq: 4, role: markers, filename: assets/KR6q0224_004-J.markers.yaml, hash: 'sha256:6e71deb3aad7bf982c9c8c71d83c699b2b1b558e2198b38b285dbae0efe0c9cb'}
+  - {seq: 5, role: markers, filename: assets/KR6q0224_005-J.markers.yaml, hash: 'sha256:1cc2256d5a9344013bd4625a62b28af40ff6807823f0e6d9cf03bae9af6eefd7'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6q0224_J_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0224_J_000-mulu-2
+    span:
+    - front
+    - 0
+    - 0
+  label: 李模序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0224_J_000-mulu-3
+    span:
+    - front
+    - 411
+    - 411
+  label: 行際序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0224_J_001-juan-start
+    span:
+    - body
+    - 0
+    - 7816
+  label: 靈瑞尼祖揆符禪師妙湛錄卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0224_J_001-mulu-1
+    span:
+    - body
+    - 6
+    - 6
+  label: 住秀州玅湛園語一
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0224_J_002-juan-start
+    span:
+    - body
+    - 0
+    - 5081
+  label: 靈瑞尼祖揆符禪師妙湛錄卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0224_J_002-mulu-1
+    span:
+    - body
+    - 6
+    - 6
+  label: 住秀州玅湛園語二
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0224_J_003-juan-start
+    span:
+    - body
+    - 0
+    - 6167
+  label: 靈瑞尼祖揆符禪師妙湛錄卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0224_J_003-mulu-1
+    span:
+    - body
+    - 6
+    - 6
+  label: 住秀州玅湛園語三
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0224_J_004-juan-start
+    span:
+    - body
+    - 0
+    - 9502
+  label: 靈瑞尼祖揆符禪師妙湛錄卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0224_J_004-mulu-1
+    span:
+    - body
+    - 6
+    - 6
+  label: 拈古
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0224_J_005-juan-start
+    span:
+    - body
+    - 0
+    - 8616
+  label: 靈瑞尼祖揆符禪師妙湛錄卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0224_J_005-mulu-1
+    span:
+    - body
+    - 6
+    - 6
+  label: 頌古
+  type: mulu
+  level: 1
+hash: sha256:a1b29f45440182a7e2cd761c03c6a52b6c0a8c729b6983db1815ad2be8a08f18
